@@ -1,0 +1,85 @@
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background-color: #111;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation bar */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #e10600;
+  padding: 15px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Blog posts container (Flexbox) */
+.posts {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+/* Individual post cards */
+.post {
+  background-color: white;
+  width: 300px;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.post h2 {
+  text-align: center;
+}
+
+.post p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Button styling */
+.post button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background-color: #e10600;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.post button:hover {
+  background-color: #b00000;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #111;
+  color: white;
+}
